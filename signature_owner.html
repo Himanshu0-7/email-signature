@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Wealth Concierge — Email Signature (Owner Version)</title>
+<!--
+  ==============================================================
+  THE WEALTH CONCIERGE — EMAIL SIGNATURE (OWNER VERSION)
+  ==============================================================
+  Engineering notes:
+  • Table-only layout — no flexbox/grid. Outlook-safe.
+  • mso-table-lspace/rspace:0pt kills Outlook cell-spacing in chains.
+  • @media responsive: stacks logo above contacts at ≤480px.
+    Outlook ignores @media — falls back to desktop table layout.
+  • Real brand SVG logo embedded as base64 data URI.
+    No external image dependencies. Works behind image-blocking.
+  • Icons: inline SVG data URIs — retina-sharp, teal #00b4a1.
+  • 1800 0 CONCIERGE displayed as words; href dials tel:1800026624.
+  • white-space:nowrap on phone/web prevents mid-word wrapping.
+  ==============================================================
+  EDITABLE FIELDS — search ✏️ EDIT to find each one
+  ==============================================================
+-->
+<style>
+  @media only screen and (max-width: 480px) {
+    /* Stack logo above contacts */
+    td.sig-logo-cell {
+      display: block !important;
+      width: 100% !important;
+      padding: 0 0 16px 0 !important;
+      text-align: center !important;
+    }
+    td.sig-logo-cell img { margin: 0 auto !important; }
+
+    /* Hide vertical pipe + spacer */
+    td.sig-vdivider,
+    td.sig-vspacer {
+      display: none !important;
+      width: 0 !important;
+      max-width: 0 !important;
+      overflow: hidden !important;
+      padding: 0 !important;
+    }
+
+    /* Contact block full width */
+    td.sig-contact-cell {
+      display: block !important;
+      width: 100% !important;
+    }
+
+    /* Larger tap targets on mobile */
+    td.sig-contact-cell a,
+    td.sig-contact-cell span { font-size: 14px !important; }
+
+    td.sig-name  { font-size: 17px !important; }
+    td.sig-title { font-size: 13px !important; }
+  }
+
+  /* Preview wrapper — not pasted into email client */
+  body { font-family: Aptos, Calibri, Arial, sans-serif; background: #fff; padding: 32px; margin: 0; }
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     COPY EVERYTHING BETWEEN "SIGNATURE START" AND "SIGNATURE END"
+     INTO YOUR EMAIL CLIENT HTML SIGNATURE EDITOR.
+     ============================================================ -->
+
+<!-- SIGNATURE START -->
+<table width="100%" cellpadding="0" cellspacing="0" border="0" style="border:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;max-width:600px;">
+  <tr>
+    <td style="padding:0;font-size:0;line-height:1;">
+
+      <!-- ── NAME (OWNER: no title) ── -->
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" style="border:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;">
+        <tr>
+          <td class="sig-name" style="padding:0 0 14px 0;font-family:Aptos,Calibri,Arial,sans-serif;font-size:15px;font-weight:700;line-height:1.3;color:#062e3d;">
+            <!-- ✏️ EDIT: Name -->
+            Matthew Dendle
+          </td>
+        </tr>
+      </table>
+
+      <!-- ── TEAL RULE ── -->
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" style="border:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;">
+        <tr>
+          <td height="1" style="height:1px;line-height:0;font-size:0;background-color:#00b4a1;padding:0;">&nbsp;</td>
+        </tr>
+        <tr><td height="14" style="height:14px;line-height:0;font-size:0;">&nbsp;</td></tr>
+      </table>
+
+      <!-- ── LOGO | CONTACT ── -->
+      <table width="100%" cellpadding="0" cellspacing="0" border="0" style="border:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;">
+        <tr valign="top">
+
+          <!-- LOGO (real brand SVG, base64 embedded) -->
+          <td class="sig-logo-cell" width="185" valign="middle" style="padding:0 20px 0 0;vertical-align:middle;width:185px;">
+            <img
+              src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgZGF0YS1uYW1lPSJMYXllciAxIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODg4IDEwNzIuOTIiPgogIDxkZWZzPgogICAgPHN0eWxlPgogICAgICAuY2xzLTEgeyBmaWxsOiAjMDBiNGExOyB9CiAgICAgIC5jbHMtMiB7IGZpbGw6ICMwZTU4Njk7IH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgogIDxnPgogICAgPHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMjY0Ljc2LDgyMS42MmMtNS4zOC0yNC4xOS0xNy42OS0zMi40OC0zNi43NC0zMi40OC0yMy43NSwwLTM2Ljc0LDE0Ljc4LTM2Ljc0LDUzLjA5djE3LjAyYzAsMzguMywxMi45OSw1My4wOSwzNi43NCw1My4wOSwyMC4xNiwwLDMxLjU4LTkuODYsMzYuNzQtMzIuNDhoMTguNTljLTQuOTMsMzQuNzItMjUuOTgsNDkuOTUtNTUuMzMsNDkuOTUtMzQuMjcsMC01Ni0yMC42MS01Ni03MC41NnYtMTcuMDJjMC00OS45NSwyMS43Mi03MC41Niw1Ni03MC41NiwzMC40NywwLDUwLjYyLDE2LjEzLDU1LjU1LDQ5Ljk1aC0xOC44MVoiLz4KICAgIDxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTQxNS43NCw5MjkuODFjLTM0LjI3LDAtNTYtMjAuNjEtNTYtNzAuNTZ2LTE3LjAyYzAtNDkuOTUsMjEuNzMtNzAuNTYsNTYtNzAuNTZzNTYsMjAuNjEsNTYsNzAuNTZ2MTcuMDJjMCw0OS45NS0yMS43Miw3MC41Ni01Niw3MC41NlpNMzc4Ljk5LDg1OS4yNWMwLDM4LjMsMTIuOTksNTMuMDksMzYuNzQsNTMuMDlzMzYuNzMtMTQuNzgsMzYuNzMtNTMuMDl2LTE3LjAyYzAtMzguMy0xMi45OS01My4wOS0zNi43My01My4wOXMtMzYuNzQsMTQuNzgtMzYuNzQsNTMuMDl2MTcuMDJaIi8+CiAgICA8cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik02NjUuMDUsNzczLjQ2djE1NC41NmgtMTguODJsLTY2Ljc1LTExNi45M3YxMTYuOTNoLTE5LjI3di0xNTQuNTZoMTguMzdsNjcuMiwxMTguMDV2LTExOC4wNWgxOS4yN1oiLz4KICAgIDxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTg0Ni4yNyw4MjEuNjJjLTUuMzgtMjQuMTktMTcuNjktMzIuNDgtMzYuNzQtMzIuNDgtMjMuNzUsMC0zNi43NCwxNC43OC0zNi43NCw1My4wOXYxNy4wMmMwLDM4LjMsMTIuOTksNTMuMDksMzYuNzQsNTMuMDksMjAuMTYsMCwzMS41OC05Ljg2LDM2Ljc0LTMyLjQ4aDE4LjU5Yy00LjkzLDM0LjcyLTI1Ljk4LDQ5Ljk1LTU1LjMzLDQ5Ljk1LTM0LjI3LDAtNTYtMjAuNjEtNTYtNzAuNTZ2LTE3LjAyYzAtNDkuOTUsMjEuNzItNzAuNTYsNTYtNzAuNTYsMzAuNDcsMCw1MC42MiwxNi4xMyw1NS41NSw0OS45NWgtMTguODFaIi8+CiAgICA8cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik05NzAuNTksOTI4LjAyaC0xOS4yN3YtMTU0LjU2aDE5LjI3djE1NC41NloiLz4KICAgIDxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTExNjIuMzMsNzczLjQ2djE3LjQ3aC03My45MnY0OC4zOGg2Ny4ydjE3LjQ3aC02Ny4ydjUzLjc2aDczLjkydjE3LjQ3aC05My4xOXYtMTU0LjU2aDkzLjE5WiIvPgogICAgPHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTMzNi42MSw5MjguMDJsLTMyLjI1LTY1LjE4aC0zNi41MXY2NS4xOGgtMTkuMjd2LTE1NC41Nmg0OS4yOGMzNS42MSwwLDU2LjIyLDE0Ljc5LDU2LjIyLDQ0LjgsMCwyMS43My0xMC43NSwzNS4zOS0zMC40Nyw0MS4yMmwzNC41LDY4LjU0aC0yMS41Wk0xMjk3Ljg2LDg0NS4zN2MyNi4yLDAsMzYuOTYtOC4wNiwzNi45Ni0yNy4xcy0xMC43NS0yNy4zMy0zNi45Ni0yNy4zM2gtMzAuMDJ2NTQuNDNoMzAuMDJaIi8+CiAgICA8cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik0xNTQ3LjE3LDg1MC4zdjguOTZjMCw0OS45NS0yMi42Miw3MC41Ni01Ni45LDcwLjU2cy01Ni0yMC42MS01Ni03MC41NnYtMTcuMDJjMC00OS45NSwyMS43My03MC41Niw1Ni03MC41NiwzMC4wMSwwLDUwLjYyLDE1LjksNTUuNTUsNDkuOTVoLTE4LjgyYy00LjkzLTIzLjA3LTE3LjAyLTMyLjQ4LTM2LjczLTMyLjQ4LTIzLjc1LDAtMzYuNzQsMTQuNzgtMzYuNzQsNTMuMDl2MTcuMDJjMCwzOC4zLDEyLjk5LDUzLjA5LDM2Ljc0LDUzLjA5LDIxLjcyLDAsMzUuMzktMTIuNTQsMzcuNC00NC41OGgtMzYuNzN2LTE3LjQ3aDU2LjIzWiIvPgogICAgPHBhdGggY2xhc3M9ImNscy0yIiBkPSJNMTcyOC44NCw3NzMuNDZ2MTcuNDdoLTczLjkydjQ4LjM4aDY3LjJ2MTcuNDdoLTY3LjJ2NTMuNzZoNzMuOTJ2MTcuNDdoLTkzLjE4di0xNTQuNTZoOTMuMThaIi8+CiAgPC9nPgogIDxnPgogICAgPHBhdGggY2xhc3M9ImNscy0xIiBkPSJNMTYwLjM0LDY1Ni4yMWgtNDMuNDlsLTYzLjI5LTI2Ny45Mmg0OC4xNWw0MS4xNiwxOTEuNDMsNTQuNzUtMTkxLjQzaDQxLjU1bDU1LjkxLDE5Mi41OSw0MS4xNi0xOTIuNTloNDguMTVsLTYzLjI5LDI2Ny45MmgtNDMuODhsLTU4LjY0LTE5NC45Mi01OC4yNCwxOTQuOTJaIi8+CiAgICA8cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Ik02NTguODksMzg4LjI5djM5LjIyaC0xMTkuMnY3MC42N2gxMDcuNTZ2MzguODNoLTEwNy41NnY4MC4zOGgxMTkuMnYzOC44M2gtMTY0LjI1di0yNjcuOTJoMTY0LjI1WiIvPgogICAgPHBhdGggY2xhc3M9ImNscy0xIiBkPSJNNzUwLjUxLDY1Ni4yMWw5My4xOS0yNjcuOTJoNDIuNzJsOTMuMTksMjY3LjkyaC00Ny43NmwtMTguMjUtNTUuNTNoLTk2LjY4bC0xOC4yNSw1NS41M2gtNDguMTZaTTgyOS4zNCw1NjEuODZoNzEuNDRsLTM1LjcyLTEwOC4zNC0zNS43MiwxMDguMzRaIi8+CiAgICA8cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Ik0xMTMyLjk3LDYxNy4zOGgxMTkuMnYzOC44M2gtMTY0LjI1di0yNjcuOTJoNDUuMDR2MjI5LjA5WiIvPgogICAgPHBhdGggY2xhc3M9ImNscy0xIiBkPSJNMTUxNi4yLDM4OC4yOXYzOS4yMmgtNzYuODh2MjI4LjcxaC00NS4wNHYtMjI4LjcxaC03Ny4yN3YtMzkuMjJoMTk5LjJaIi8+CiAgICA8cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Ik0xNjcxLjEyLDQ5OC4xOGgxMDIuNTF2LTEwOS44OWg0NS4wNHYyNjcuOTJoLTQ1LjA0di0xMTkuMjFoLTEwMi41MXYxMTkuMjFoLTQ1LjA0di0yNjcuOTJoNDUuMDR2MTA5Ljg5WiIvPgogIDwvZz4KICA8Zz4KICAgIDxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTc4Mi44NywxMjguMTd2MTcuNDdoLTQ3LjA0djEzNy4wOWgtMTkuMjZ2LTEzNy4wOWgtNDcuMDR2LTE3LjQ3aDExMy4zNFoiLz4KICAgIDxwYXRoIGNsYXNzPSJjbHMtMiIgZD0iTTkwOS4yMSwxOTQuMDNoNjYuM3YtNjUuODZoMTkuMjd2MTU0LjU2aC0xOS4yN3YtNzEuMjNoLTY2LjN2NzEuMjNoLTE5LjI3di0xNTQuNTZoMTkuMjd2NjUuODZaIi8+CiAgICA8cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik0xMjEyLjk2LDEyOC4xN3YxNy40N2gtNzMuOTJ2NDguMzhoNjcuMnYxNy40N2gtNjcuMnY1My43Nmg3My45MnYxNy40N2gtOTMuMTl2LTE1NC41Nmg5My4xOVoiLz4KICA8L2c+Cjwvc3ZnPg=="
+              width="175" height="99"
+              alt="The Wealth Concierge"
+              border="0"
+              style="display:block;border:0;outline:0;text-decoration:none;-ms-interpolation-mode:bicubic;"
+            >
+          </td>
+
+          <!-- VERTICAL PIPE (hidden on mobile) -->
+          <td class="sig-vdivider" width="1" style="width:1px;background-color:#00b4a1;padding:0;font-size:0;line-height:0;">&nbsp;</td>
+
+          <!-- SPACER (hidden on mobile) -->
+          <td class="sig-vspacer" width="20" style="width:20px;padding:0;font-size:0;line-height:0;">&nbsp;</td>
+
+          <!-- CONTACT DETAILS -->
+          <td class="sig-contact-cell" valign="middle" style="padding:0;vertical-align:middle;">
+            <table cellpadding="0" cellspacing="0" border="0" style="border:0;border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;">
+
+              <!-- MOBILE NUMBER -->
+              <tr>
+                <td width="24" valign="middle" style="padding:0 9px 10px 0;vertical-align:middle;width:24px;">
+                  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iNyIgeT0iMiIgd2lkdGg9IjEwIiBoZWlnaHQ9IjIwIiByeD0iMiIgcnk9IjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwYjRhMSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMTIiIGN5PSIxOCIgcj0iMSIgZmlsbD0iIzAwYjRhMSIvPjwvc3ZnPg==" width="16" height="16" alt="" border="0" style="display:block;border:0;outline:0;">
+                </td>
+                <td valign="middle" style="padding:0 0 10px 0;vertical-align:middle;">
+                  <!-- ✏️ EDIT: mobile number — update BOTH href and display text -->
+                  <a href="tel:0452047378" style="font-family:Aptos,Calibri,Arial,sans-serif;font-size:13px;color:#0b5c6d;text-decoration:none;white-space:nowrap;">0452 047 378</a>
+                </td>
+              </tr>
+
+              <!-- 1800 NUMBER — display as words, dial as numeric -->
+              <tr>
+                <td width="24" valign="middle" style="padding:0 9px 10px 0;vertical-align:middle;">
+                  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTYuNiAxMC44YTE0LjczIDE0LjczIDAgMCAwIDYuNiA2LjZsLjIyLS4yMiAyLjItMi4yYTEgMSAwIDAgMSAxLjExLS4yMWwuNS4yM2E5IDkgMCAwIDAgMy4wNy41OSAxIDEgMCAwIDEgMSAxVjE4YTEgMSAwIDAgMS0xIDFBNyA3IDAgMCAxIDMgN2ExIDEgMCAwIDEgMS0xaDMuNWExIDEgMCAwIDEgMSAxdi4wMWMwIDEuMDcuMiAyLjEyLjU5IDMuMWwuMjQuNTNhMSAxIDAgMCAxLS4yMSAxLjExbC0yLjIgMi4yLS4zMi4zMXoiIGZpbGw9IiMwMGI0YTEiLz48L3N2Zz4=" width="16" height="16" alt="" border="0" style="display:block;border:0;outline:0;">
+                </td>
+                <td valign="middle" style="padding:0 0 10px 0;vertical-align:middle;">
+                  <a href="tel:1800026624" style="font-family:Aptos,Calibri,Arial,sans-serif;font-size:13px;color:#0b5c6d;text-decoration:none;white-space:nowrap;">1800 0 CONCIERGE</a>
+                </td>
+              </tr>
+
+              <!-- WEBSITE -->
+              <tr>
+                <td width="24" valign="middle" style="padding:0 9px 10px 0;vertical-align:middle;">
+                  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBvbHlnb24gcG9pbnRzPSI1LDE5IDE5LDE5IDE5LDUiIGZpbGw9IiMwMGI0YTEiLz48L3N2Zz4=" width="16" height="16" alt="" border="0" style="display:block;border:0;outline:0;">
+                </td>
+                <td valign="middle" style="padding:0 0 10px 0;vertical-align:middle;">
+                  <!-- ✏️ EDIT: website -->
+                  <a href="https://www.thewealthconcierge.com.au" style="font-family:Aptos,Calibri,Arial,sans-serif;font-size:13px;color:#0b5c6d;text-decoration:none;white-space:nowrap;">www.thewealthconcierge.com.au</a>
+                </td>
+              </tr>
+
+              <!-- ADDRESS -->
+              <tr>
+                <td width="24" valign="top" style="padding:0 9px 0 0;vertical-align:top;">
+                  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDJDOC4xMyAyIDUgNS4xMyA1IDljMCA1LjI1IDcgMTMgNyAxM3MtNy03Ljc1LTctMTNhNyA3IDAgMCAxIDE0IDBjMCA1LjI1LTcgMTMtNyAxM3MtNy03Ljc1LTctMTNBNyA3IDAgMCAxIDEyIDJ6bTAgOS41YTIuNSAyLjUgMCAxIDAgMC01IDIuNSAyLjUgMCAwIDAgMCA1eiIgZmlsbD0iIzAwYjRhMSIvPjwvc3ZnPg==" width="16" height="16" alt="" border="0" style="display:block;border:0;outline:0;margin-top:2px;">
+                </td>
+                <td valign="top" style="padding:0;vertical-align:top;">
+                  <!-- ✏️ EDIT: address -->
+                  <span style="font-family:Aptos,Calibri,Arial,sans-serif;font-size:13px;color:#0b5c6d;line-height:1.45;">Level 3, 240 Queen St,<br>Brisbane Q 4000</span>
+                </td>
+              </tr>
+
+            </table>
+          </td>
+
+        </tr>
+      </table>
+
+    </td>
+  </tr>
+</table>
+<!-- SIGNATURE END -->
+
+</body>
+</html>
